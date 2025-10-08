@@ -4,7 +4,7 @@
 
 ## 🚀 Live Demo
 
-**[View Live Site](https://your-username.github.io/strike-platform)** _(Update this URL after deployment)_
+**[View Live Site](https://karanyede.github.io/strike/)** 🌟
 
 ## 📸 Screenshots
 
@@ -68,8 +68,8 @@ _Perfect mobile experience with hamburger menu_
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-username/strike-platform.git
-   cd strike-platform
+   git clone https://github.com/karanyede/strike.git
+   cd strike
    ```
 
 2. **Open in browser**
