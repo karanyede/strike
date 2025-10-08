@@ -165,7 +165,7 @@
 }
 
 .feature-card:hover h3 {
-  color: var(--primary);
+  color: var(--white);
 }
 
 .feature-card p {
@@ -178,7 +178,7 @@
 }
 
 .feature-card:hover p {
-  color: var(--dark-light);
+  color: var(--light);
 }
 
 /* Courses Section */
