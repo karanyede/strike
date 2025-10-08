@@ -1,0 +1,452 @@
+/* Hero Section Styles */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-hero);
+  background-size: 400% 400%;
+  animation: gradient-bg-shift 10s ease infinite;
+  overflow: hidden;
+  padding-top: 80px; /* Account for fixed header */
+}
+
+@keyframes gradient-bg-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 100% 50%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  75% {
+    background-position: 0% 100%;
+  }
+}
+
+/* Animated Background Shapes */
+.bg-shapes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.shape {
+  position: absolute;
+  opacity: 0.1;
+  animation-duration: 20s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.shape-1 {
+  width: 100px;
+  height: 100px;
+  background: var(--white);
+  border-radius: 50%;
+  top: 20%;
+  left: 10%;
+  animation: float-1 20s linear infinite;
+}
+
+.shape-2 {
+  width: 80px;
+  height: 80px;
+  background: var(--accent);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  top: 60%;
+  right: 15%;
+  animation: float-2 15s linear infinite;
+}
+
+.shape-3 {
+  width: 120px;
+  height: 120px;
+  background: var(--primary);
+  border-radius: var(--radius-lg);
+  top: 40%;
+  left: 80%;
+  animation: float-3 25s linear infinite;
+  filter: blur(1px);
+}
+
+.shape-4 {
+  width: 60px;
+  height: 60px;
+  background: var(--white);
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+  top: 80%;
+  left: 20%;
+  animation: float-4 18s linear infinite;
+}
+
+.shape-5 {
+  width: 90px;
+  height: 90px;
+  background: var(--secondary);
+  border-radius: 50%;
+  top: 10%;
+  right: 30%;
+  animation: float-5 22s linear infinite;
+  filter: blur(2px);
+}
+
+@keyframes float-1 {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.1;
+  }
+  25% {
+    transform: translateY(-20px) rotate(90deg);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-40px) rotate(180deg);
+    opacity: 0.1;
+  }
+  75% {
+    transform: translateY(-20px) rotate(270deg);
+    opacity: 0.2;
+  }
+}
+
+@keyframes float-2 {
+  0%,
+  100% {
+    transform: translateX(0px) translateY(0px) rotate(0deg);
+    opacity: 0.1;
+  }
+  33% {
+    transform: translateX(-30px) translateY(-15px) rotate(120deg);
+    opacity: 0.2;
+  }
+  66% {
+    transform: translateX(30px) translateY(-30px) rotate(240deg);
+    opacity: 0.15;
+  }
+}
+
+@keyframes float-3 {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.1;
+  }
+  50% {
+    transform: scale(1.2) rotate(180deg);
+    opacity: 0.2;
+  }
+}
+
+@keyframes float-4 {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+    opacity: 0.1;
+  }
+  25% {
+    transform: translateY(-10px) rotate(45deg) scale(1.1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-20px) rotate(90deg) scale(0.9);
+    opacity: 0.2;
+  }
+  75% {
+    transform: translateY(-10px) rotate(135deg) scale(1.1);
+    opacity: 0.15;
+  }
+}
+
+@keyframes float-5 {
+  0%,
+  100% {
+    transform: translateX(0px) scale(1);
+    opacity: 0.1;
+  }
+  50% {
+    transform: translateX(-50px) scale(1.3);
+    opacity: 0.25;
+  }
+}
+
+/* Hero Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: var(--white);
+  max-width: 800px;
+  padding: var(--spacing-lg);
+}
+
+/* Coming Soon Badge */
+.coming-soon-badge {
+  display: inline-block;
+  margin-bottom: var(--spacing-lg);
+  animation: slideDown 1s ease-out 0.5s both;
+}
+
+.coming-soon-badge span {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-md);
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0);
+  }
+}
+
+/* Hero Title */
+.hero-title {
+  margin-bottom: var(--spacing-lg);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  animation: slideUp 1s ease-out 0.8s both;
+}
+
+.hero-title .gradient-text {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 50%, #e2e8f0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% 200%;
+  animation: gradient-shift 3s ease infinite;
+}
+
+/* Hero Subtitle */
+.hero-subtitle {
+  font-size: var(--text-xl);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--spacing-xl);
+  opacity: 0.9;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  animation: slideUp 1s ease-out 1.1s both;
+}
+
+/* Hero Actions */
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  align-items: center;
+  animation: slideUp 1s ease-out 1.4s both;
+}
+
+.hero-actions .btn {
+  min-width: 200px;
+  font-size: var(--text-lg);
+  padding: 1.25rem 2.5rem;
+}
+
+.hero-actions .btn-primary {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-actions .btn-primary::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+.hero-actions .btn-primary:hover::before {
+  left: 100%;
+}
+
+.hero-actions .btn-primary:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.hero-actions .btn-secondary {
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  color: var(--white);
+}
+
+.hero-actions .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* Animation Keyframes */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Data Packet Animation (Inspired by Paper Airplane) */
+.hero::after {
+  content: "📊";
+  position: absolute;
+  font-size: 2rem;
+  top: 20%;
+  left: -50px;
+  animation: data-packet-fly 8s ease-in-out infinite;
+  z-index: 1;
+}
+
+@keyframes data-packet-fly {
+  0% {
+    transform: translateX(-50px) translateY(0px) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  25% {
+    transform: translateX(25vw) translateY(-20px) rotate(15deg);
+  }
+  50% {
+    transform: translateX(50vw) translateY(-40px) rotate(0deg);
+  }
+  75% {
+    transform: translateX(75vw) translateY(-20px) rotate(-15deg);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(calc(100vw + 50px)) translateY(0px) rotate(0deg);
+    opacity: 0;
+  }
+}
+
+/* Parallax Effect */
+.hero-content {
+  transform: translateZ(0);
+}
+
+.bg-shapes {
+  transform: translateZ(-1px) scale(1.5);
+}
+
+/* Performance Optimizations */
+.shape {
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Hover Effects for Interactive Elements */
+.hero-actions .btn {
+  transition: all var(--transition-normal) var(--ease-out-cubic);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .hero {
+    animation: none;
+  }
+
+  .shape {
+    animation: none;
+  }
+
+  .coming-soon-badge span {
+    animation: none;
+  }
+
+  .hero-title,
+  .hero-subtitle,
+  .hero-actions {
+    animation: fadeIn 0.5s ease both;
+  }
+
+  .hero::after {
+    display: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .hero {
+    background: linear-gradient(135deg, #000000 0%, #333333 100%);
+  }
+
+  .coming-soon-badge span {
+    background: var(--white);
+    color: var(--dark);
+    border-color: var(--white);
+  }
+}

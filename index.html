@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STRIKE - Premium Course Platform</title>
+    <meta
+      name="description"
+      content="Master DSA, Gen AI, and advanced programming with STRIKE's premium course platform. Coming Q1 2025."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/variables.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/hero.css" />
+    <link rel="stylesheet" href="styles/features.css" />
+    <link rel="stylesheet" href="styles/interactive.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+  </head>
+  <body>
+    <!-- Loading Animation -->
+    <div class="loader" id="loader">
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <h1>STRIKE</h1>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="desktop-nav">
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#courses">Courses</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Mobile Hamburger -->
+        <label for="menu-toggle" class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav class="mobile-nav">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <!-- Animated Background Shapes -->
+        <div class="bg-shapes">
+          <div class="shape shape-1"></div>
+          <div class="shape shape-2"></div>
+          <div class="shape shape-3"></div>
+          <div class="shape shape-4"></div>
+          <div class="shape shape-5"></div>
+        </div>
+
+        <div class="container">
+          <div class="hero-content">
+            <div class="coming-soon-badge">
+              <span>Coming Q1 2025</span>
+            </div>
+
+            <h1 class="hero-title">
+              Master <span class="gradient-text">Programming</span><br />
+              With <span class="gradient-text">STRIKE</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              Unlock your potential with our premium courses in Data Structures
+              & Algorithms, Generative AI, and cutting-edge programming
+              technologies.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#modal-preview" class="btn btn-primary">
+                <span>Get Early Access</span>
+                <div class="btn-shine"></div>
+              </a>
+              <a href="#features" class="btn btn-secondary">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features" class="features">
+        <div class="container">
+          <div class="section-header">
+            <h2>Why Choose STRIKE?</h2>
+            <p>
+              Experience learning like never before with our innovative approach
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon">🎯</div>
+              <h3>Structured DSA</h3>
+              <p>
+                Master algorithms with guided learning paths and real-world
+                applications
+              </p>
+              <div class="feature-glow"></div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">🤖</div>
+              <h3>Gen AI Mastery</h3>
+              <p>
+                Dive deep into artificial intelligence and machine learning
+                fundamentals
+              </p>
+              <div class="feature-glow"></div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">⚡</div>
+              <h3>Fast-Track Learning</h3>
+              <p>
+                Accelerated courses designed for busy professionals and students
+              </p>
+              <div class="feature-glow"></div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">👥</div>
+              <h3>Expert Mentorship</h3>
+              <p>
+                Get guidance from industry professionals and experienced
+                developers
+              </p>
+              <div class="feature-glow"></div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">🏆</div>
+              <h3>Certification</h3>
+              <p>
+                Earn industry-recognized certificates to boost your career
+                prospects
+              </p>
+              <div class="feature-glow"></div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">💡</div>
+              <h3>Project-Based</h3>
+              <p>
+                Build real projects that showcase your skills to potential
+                employers
+              </p>
+              <div class="feature-glow"></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Course Categories (Tabs) -->
+      <section id="courses" class="courses">
+        <div class="container">
+          <div class="section-header">
+            <h2>Course Categories</h2>
+            <p>Explore our comprehensive curriculum</p>
+          </div>
+
+          <div class="tabs">
+            <input type="radio" name="course-tab" id="tab1" checked />
+            <input type="radio" name="course-tab" id="tab2" />
+            <input type="radio" name="course-tab" id="tab3" />
+
+            <div class="tab-labels">
+              <label for="tab1">Data Structures & Algorithms</label>
+              <label for="tab2">Generative AI</label>
+              <label for="tab3">Full Stack Development</label>
+            </div>
+
+            <div class="tab-content">
+              <div class="tab-panel">
+                <div class="course-content">
+                  <h3>Master Data Structures & Algorithms</h3>
+                  <ul>
+                    <li>Arrays, Linked Lists, Stacks & Queues</li>
+                    <li>Trees, Graphs & Advanced Data Structures</li>
+                    <li>Sorting & Searching Algorithms</li>
+                    <li>Dynamic Programming & Greedy Algorithms</li>
+                    <li>Problem Solving Techniques</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="tab-panel">
+                <div class="course-content">
+                  <h3>Generative AI & Machine Learning</h3>
+                  <ul>
+                    <li>Introduction to Neural Networks</li>
+                    <li>Large Language Models (LLMs)</li>
+                    <li>Prompt Engineering</li>
+                    <li>Computer Vision & NLP</li>
+                    <li>AI Ethics & Best Practices</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="tab-panel">
+                <div class="course-content">
+                  <h3>Full Stack Development</h3>
+                  <ul>
+                    <li>Frontend: React, Vue, Angular</li>
+                    <li>Backend: Node.js, Python, Java</li>
+                    <li>Database Design & Management</li>
+                    <li>Cloud Deployment & DevOps</li>
+                    <li>API Design & Integration</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials (Carousel) -->
+      <section class="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <h2>What Students Say</h2>
+          </div>
+
+          <div class="carousel">
+            <input type="radio" name="testimonial" id="slide1" checked />
+            <input type="radio" name="testimonial" id="slide2" />
+            <input type="radio" name="testimonial" id="slide3" />
+
+            <div class="carousel-slides">
+              <div class="slide">
+                <blockquote>
+                  <p>
+                    "STRIKE's approach to teaching DSA completely changed how I
+                    think about problem-solving. The structured curriculum is
+                    amazing!"
+                  </p>
+                  <cite>- Sarah Chen, Software Engineer</cite>
+                </blockquote>
+              </div>
+
+              <div class="slide">
+                <blockquote>
+                  <p>
+                    "The Gen AI course was exactly what I needed to transition
+                    into machine learning. Highly recommended!"
+                  </p>
+                  <cite>- Michael Rodriguez, Data Scientist</cite>
+                </blockquote>
+              </div>
+
+              <div class="slide">
+                <blockquote>
+                  <p>
+                    "Project-based learning with expert mentorship made all the
+                    difference in my career growth."
+                  </p>
+                  <cite>- Alex Kim, Full Stack Developer</cite>
+                </blockquote>
+              </div>
+            </div>
+
+            <div class="carousel-controls">
+              <label for="slide1"></label>
+              <label for="slide2"></label>
+              <label for="slide3"></label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ (Accordion) -->
+      <section id="about" class="faq">
+        <div class="container">
+          <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+          </div>
+
+          <div class="accordion-container">
+            <div class="accordion">
+              <input type="checkbox" id="faq1" class="accordion-toggle" />
+              <label for="faq1" class="accordion-header">
+                What is STRIKE?
+                <span class="icon">+</span>
+              </label>
+              <div class="accordion-content">
+                <p>
+                  STRIKE is a premium course platform focused on providing
+                  high-quality education in Data Structures & Algorithms,
+                  Generative AI, and modern programming technologies. We combine
+                  structured learning with hands-on projects and expert
+                  mentorship.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion">
+              <input type="checkbox" id="faq2" class="accordion-toggle" />
+              <label for="faq2" class="accordion-header">
+                When will courses be available?
+                <span class="icon">+</span>
+              </label>
+              <div class="accordion-content">
+                <p>
+                  We're launching in Q1 2025! Sign up for early access to be
+                  notified when enrollment opens and get exclusive preview
+                  content.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion">
+              <input type="checkbox" id="faq3" class="accordion-toggle" />
+              <label for="faq3" class="accordion-header">
+                What makes STRIKE different?
+                <span class="icon">+</span>
+              </label>
+              <div class="accordion-content">
+                <p>
+                  Our unique combination of structured curriculum, project-based
+                  learning, expert mentorship, and focus on cutting-edge
+                  technologies like Gen AI sets us apart. We're designed for
+                  serious learners who want to excel.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion">
+              <input type="checkbox" id="faq4" class="accordion-toggle" />
+              <label for="faq4" class="accordion-header">
+                Do you offer certificates?
+                <span class="icon">+</span>
+              </label>
+              <div class="accordion-content">
+                <p>
+                  Yes! Upon completion of our courses, you'll receive
+                  industry-recognized certificates that you can showcase on
+                  LinkedIn and your resume.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact">
+        <div class="container">
+          <div class="section-header">
+            <h2>Get Early Access</h2>
+            <p>Be the first to know when STRIKE launches</p>
+          </div>
+
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Stay Connected</h3>
+              <p>
+                Join our community and get exclusive updates, free resources,
+                and early access to course previews.
+              </p>
+
+              <div class="social-links">
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">LinkedIn</a>
+                <a href="#" class="social-link">Discord</a>
+              </div>
+            </div>
+
+            <div class="newsletter">
+              <h3>Newsletter Signup</h3>
+              <p>Get weekly coding tips and be first to access new courses</p>
+              <div class="newsletter-form">
+                <input
+                  type="email"
+                  placeholder="Enter your email"
+                  class="newsletter-input"
+                />
+                <button class="btn btn-primary">Subscribe</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>STRIKE</h3>
+            <p>Empowering the next generation of developers</p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>Platform</h4>
+              <a href="#courses">Courses</a>
+              <a href="#features">Features</a>
+              <a href="#about">About</a>
+            </div>
+
+            <div class="footer-column">
+              <h4>Support</h4>
+              <a href="#contact">Contact</a>
+              <a href="#faq">FAQ</a>
+              <a href="#">Help Center</a>
+            </div>
+
+            <div class="footer-column">
+              <h4>Legal</h4>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms of Service</a>
+              <a href="#">Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 STRIKE Platform. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Course Preview Modal -->
+    <div id="modal-preview" class="modal">
+      <div class="modal-content">
+        <a href="#" class="modal-close">&times;</a>
+        <h2>Course Preview</h2>
+        <div class="modal-body">
+          <h3>Get Early Access to STRIKE</h3>
+          <p>
+            Be among the first to experience our premium course platform. Join
+            our waitlist and get:
+          </p>
+          <ul>
+            <li>✅ Exclusive preview content</li>
+            <li>✅ Early bird pricing (50% off)</li>
+            <li>✅ Free bonus materials</li>
+            <li>✅ Direct access to instructors</li>
+          </ul>
+          <div class="modal-form">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="modal-input"
+            />
+            <button class="btn btn-primary">Join Waitlist</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
