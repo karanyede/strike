@@ -102,7 +102,7 @@ _Perfect mobile experience with hamburger menu_
   --secondary: #8b5cf6; /* Purple */
   --accent: #ec4899; /* Pink */
   --gradient-hero: linear-gradient(
-    135deg,
+    135deg, 
     #667eea 0%,
     #764ba2 50%,
     #f093fb 100%

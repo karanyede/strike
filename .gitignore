@@ -61,3 +61,8 @@ screenshots/
 # Local development
 .local
 .vercel
+
+deploy.bat
+deploy.sh
+
+assets
