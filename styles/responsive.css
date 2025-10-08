@@ -188,6 +188,17 @@
 
   .social-links {
     justify-content: center;
+    gap: var(--spacing-lg);
+  }
+
+  .social-link {
+    width: 56px;
+    height: 56px;
+  }
+
+  .social-link svg {
+    width: 28px;
+    height: 28px;
   }
 }
 

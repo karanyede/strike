@@ -60,3 +60,4 @@ screenshots/
 
 # Local development
 .local
+.vercel

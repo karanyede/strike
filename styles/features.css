@@ -326,6 +326,7 @@
 .social-links {
   display: flex;
   gap: var(--spacing-md);
+  justify-content: center;
 }
 
 .social-link {
@@ -341,12 +342,94 @@
   text-decoration: none;
   transition: all var(--transition-normal);
   backdrop-filter: blur(10px);
+  position: relative;
+  overflow: hidden;
+}
+
+.social-link svg {
+  width: 24px;
+  height: 24px;
+  transition: all var(--transition-normal);
+  z-index: 2;
+  position: relative;
+}
+
+.social-link::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--primary) 100%);
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+  z-index: 1;
 }
 
 .social-link:hover {
   background: rgba(255, 255, 255, 0.2);
   transform: translateY(-2px) scale(1.05);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.social-link:hover::before {
+  opacity: 0.8;
+}
+
+.social-link:hover svg {
+  transform: scale(1.1);
+  color: var(--white);
+}
+
+/* Individual social link colors on hover */
+.social-link:nth-child(1):hover::before {
+  background: linear-gradient(
+    135deg,
+    #1da1f2 0%,
+    #0d8bd9 100%
+  ); /* Twitter Blue */
+}
+
+.social-link:nth-child(2):hover::before {
+  background: linear-gradient(
+    135deg,
+    #0077b5 0%,
+    #005885 100%
+  ); /* LinkedIn Blue */
+}
+
+.social-link:nth-child(3):hover::before {
+  background: linear-gradient(
+    135deg,
+    #5865f2 0%,
+    #4752c4 100%
+  ); /* Discord Blurple */
+}
+
+/* Accessibility improvements for social links */
+.social-link:focus {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+
+.social-link:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.2);
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .social-link {
+    border: 2px solid var(--white);
+  }
+
+  .social-link:hover {
+    background: var(--white);
+    color: var(--dark);
+  }
 }
 
 /* Newsletter Form */
