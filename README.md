@@ -4,7 +4,7 @@
 
 ## 🚀 Live Demo
 
-**[View Live Site](https://karanyede.github.io/strike/)** 🌟
+**[View Live Site](https://strike-sigma.vercel.app/)** 🌟
 
 ## 📸 Screenshots
 
