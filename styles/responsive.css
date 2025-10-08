@@ -200,6 +200,31 @@
     width: 28px;
     height: 28px;
   }
+
+  /* Mobile Stats */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  /* Mobile Pricing */
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .pricing-card.popular {
+    transform: none;
+    order: -1;
+  }
+
+  .pricing-card.popular:hover {
+    transform: translateY(-5px);
+  }
 }
 
 /* Mobile Footer */

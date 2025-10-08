@@ -234,6 +234,36 @@ a {
   padding-bottom: var(--spacing-sm);
 }
 
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.logo-icon {
+  display: flex;
+  align-items: center;
+  animation: logo-pulse 3s ease-in-out infinite;
+}
+
+.logo-icon svg {
+  transition: all var(--transition-normal);
+}
+
+.logo:hover .logo-icon svg {
+  transform: scale(1.1) rotate(5deg);
+}
+
+@keyframes logo-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
 .logo h1 {
   font-size: var(--text-2xl);
   font-weight: var(--font-extrabold);
